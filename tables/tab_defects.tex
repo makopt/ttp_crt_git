@@ -1,0 +1,29 @@
+%% Summary of the problems found in TTP instances, published values and resources.
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.2}
+\caption{Problems that affect TTP comparisons, the studies concerned and their effect. ``This review'' marks problems first reported or quantified here.}
+\label{tab:defects}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{4.2cm}>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}p{2.6cm}@{}}
+\toprule
+\textbf{Problem} & \textbf{Studies or files concerned} & \textbf{Effect on comparisons} & \textbf{Reported by} \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Instance files}} \\
+Renting rate written with two decimals & Four library instances with $R=0.00$, including \texttt{dsj1000} with one item per city in the categorised subset; the rate of 949 more instances may be off by over 1\% & The four instances are knapsack problems, and five of nine published methods report the same value on \texttt{dsj1000}; values on the others remain comparable & \citet{alanazi2026unmasking} \\
+Instance types missing from the categorised subset & No bounded strongly correlated instance with five or ten items per city & A method tuned on the subset can hide a weakness, as held-out runs of LARC show & \citet{chebil2026larc} \\
+\addlinespace
+\multicolumn{4}{@{}l}{\textit{Published values}} \\
+Distances rounded to the nearest integer instead of rounded up & CS2SA, MA2B \citep{el2016population}, CS2SA$^\ast$ \citep{el2018efficiently} & Values can only be too high, which favours these methods & \citet{wuijts2019investigation}, \citet{namazi2023solving} \\
+Best values compared with means & CoCo$^+$ main results table \citep{namazi2023solving} & Values 0.74\% higher on average (up to 3.12\%); with means, the order of the two leading methods reverses & This review \\
+A different set reported as the categorised subset & ReinforceNS \citep{wu2024reinforcens}, categories B and C & The 38 wins over CoCo concern another set; comparable on category~A only & \citet{chebil2026larc} \\
+Instance data changed by the authors & Renting rate fixed at 0.01 for all instances \citep{chen2023influence} & Values not comparable with any other study & This review \\
+Instances that cannot be identified & Item factor of three, absent from the library \citep{pathak2020hybrid} & Results cannot be placed or reproduced & This review \\
+Outdated list of best values & New best values on \texttt{eil51} claimed against \citet{wagner2018case} \citep{rabiei2023efficiently} & Claims overstated, since \citet{wuijts2019investigation} had published better values for the same instances & This review \\
+\addlinespace
+\multicolumn{4}{@{}l}{\textit{Resources}} \\
+Unreachable instances or code & ThOP suite \citep{santos2018thief}; code of \citet{chagas2022weighted} and \citet{yafrani2018fitness} & Results cannot be reproduced from the paper alone & This review (Appendix~\ref{app:code}) \\
+\bottomrule
+\end{tabular}
+\end{table}

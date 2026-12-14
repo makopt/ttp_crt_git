@@ -1,3 +1,4 @@
+%% --- inlined from figs/fig_prisma.tex ---
 % PRISMA 2020 study-selection flow. All counts are exact, from the logged
 % search of Scopus and Web of Science on 5 September 2026 (Section 2.2),
 % plus a supplementary, non-exhaustive Google Scholar pass for preprints not
@@ -9,12 +10,12 @@
 \newcommand{\nScreened}{681}   % records screened after duplicate removal
 \newcommand{\nExclScreen}{594} % excluded at screening
 \newcommand{\nRemain}{87}      % records retained after screening (before Google Scholar)
-\newcommand{\nGS}{15}          % records added via Google Scholar (other methods)
-\newcommand{\nCombined}{102}   % reports assessed for eligibility, \nRemain + \nGS
+\newcommand{\nGS}{27}          % other methods: Google Scholar 15 + reference lists 9 (Dec 2026) + authors' later studies 3
+\newcommand{\nCombined}{114}   % reports assessed for eligibility, \nRemain + \nGS
 \newcommand{\nExclFTa}{7}      % excluded: theses
 \newcommand{\nExclFTb}{1}      % excluded: short abstract with no model
 
-\begin{figure}[htbp]
+\begin{figure}[H]
 \centering
 \begin{tikzpicture}[
   font=\footnotesize,
@@ -42,12 +43,14 @@
 \node[box,below=1.2cm of screen] (combined)
   {Reports assessed for eligibility\ \ \textbf{n=\nCombined}};
 \node[inc,below=1.0cm of combined] (final)
-  {\textbf{Included.} Studies in the review\ \ \textbf{94}\\
-   \scriptsize 93 primary studies $+$ 1 prior systematic survey};
+  {\textbf{Included.} Studies in the review\ \ \textbf{106}\\
+   \scriptsize 105 primary studies $+$ 1 prior systematic survey};
 
 \node[other,left=0.9cm of combined] (other)
-  {\textbf{Identified via other methods.} Google Scholar, preprints not
-   indexed by either database\ \ \textbf{n=\nGS}};
+  {\textbf{Identified via other methods}\ \ \textbf{n=\nGS}\\
+   \scriptsize Google Scholar, not indexed by either database (n=15);
+   reference lists of later studies, December 2026 (n=9); studies by the
+   authors published after the search (n=3)};
 
 \node[exc,right=0.5cm of dedup] (e1)
   {\textbf{n=\nDup} duplicate records removed};
@@ -72,3 +75,4 @@
 \caption{Study selection following the PRISMA~2020 statement \citep{page2021prisma}.}
 \label{fig:prisma}
 \end{figure}
+%% --- end inlined figs/fig_prisma.tex ---
