@@ -10,8 +10,8 @@
 \newcommand{\nScreened}{681}   % records screened after duplicate removal
 \newcommand{\nExclScreen}{594} % excluded at screening
 \newcommand{\nRemain}{87}      % records retained after screening (before Google Scholar)
-\newcommand{\nGS}{27}          % other methods: Google Scholar 15 + reference lists 9 (Dec 2026) + authors' later studies 3
-\newcommand{\nCombined}{114}   % reports assessed for eligibility, \nRemain + \nGS
+\newcommand{\nGS}{40}          % other methods: Google Scholar 15 + reference lists 22 new (27 found, 5 theses already found by Google Scholar; Dec 2026) + authors' later studies 3
+\newcommand{\nCombined}{127}   % reports assessed for eligibility, \nRemain + \nGS
 \newcommand{\nExclFTa}{7}      % excluded: theses
 \newcommand{\nExclFTb}{1}      % excluded: short abstract with no model
 
@@ -49,7 +49,7 @@
 \node[other,left=0.9cm of combined] (other)
   {\textbf{Identified via other methods}\ \ \textbf{n=\nGS}\\
    \scriptsize Google Scholar, not indexed by either database (n=15);
-   reference lists of later studies, December 2026 (n=9); studies by the
+   reference lists of later studies, December 2026 (n=22, after removing 5 theses already found); studies by the
    authors published after the search (n=3)};
 
 \node[exc,right=0.5cm of dedup] (e1)
@@ -60,8 +60,10 @@
    September 2026; an excluded document type; or a short abstract with no
    model};
 \node[exc,right=0.5cm of final] (e3)
-  {\textbf{n=8} excluded after combining the two streams: theses
-   (n=\nExclFTa); short abstract with no model (n=\nExclFTb)};
+  {\textbf{n=21} excluded after combining the two streams: theses
+   (n=\nExclFTa); short abstract with no model (n=\nExclFTb); not a TTP
+   study (n=8); TTP used only as a test case (n=1); not in English (n=1);
+   not peer reviewed (n=1); a review (n=1); duplicate publication (n=1)};
 
 \draw[a] (id) -- (dedup);
 \draw[a] (dedup) -- (screen);
