@@ -89,15 +89,21 @@
 \end{longtable}
 }
 %% --- end inlined tables/tab_cat_ttp1.tex ---
-\newpage
 %% --- inlined from tables/tab_cat_small.tex ---
-\begin{center}
-\footnotesize
-\captionof{table}{Catalog of PWT, MTTP and DTTP, and ThOP contributions.}
-\label{tab:cat_small}
-\begin{tabular}{@{}p{2.8cm}cp{3.0cm}p{4.9cm}p{7.9cm}@{}}
+{\footnotesize
+\begin{longtable}{@{}p{2.8cm}cp{3.0cm}p{4.9cm}p{7.9cm}@{}}
+\caption{Catalog of PWT, MTTP and DTTP, and ThOP contributions.}\label{tab:cat_small}\\
 \toprule
 \textbf{Reference} & \textbf{Year} & \textbf{Algorithm} & \textbf{Instances} & \textbf{Key result} \\
+\endfirsthead
+\multicolumn{5}{l}{\footnotesize\itshape Table~\ref{tab:cat_small} continued}\\ \toprule
+\textbf{Reference} & \textbf{Year} & \textbf{Algorithm} & \textbf{Instances} & \textbf{Key result} \\
+\midrule
+\endhead
+\midrule \multicolumn{5}{r}{\footnotesize continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
 \midrule
 \multicolumn{5}{l}{\textbf{PWT} (4 papers)} \\ \midrule
 \citet{polyakovskiy2015packing} & 2015 & PWT MIP & eil51/76/101 (small) and pla33810/85900 (large), 3 KP types & Exact MIP is optimal only on small instances; a fast heuristic is near-optimal on large ones. \\
@@ -120,7 +126,6 @@
 \citet{huynh2023self} & 2023 & SAAS-HC & The 432-instance benchmark of santos2018thief & SAAS-HC matches the quality of ACO++ using one parameter set instead of 48 tuned sets. \\
 \citet{bloch2024thief} & 2024 & series-parallel theory & Theoretical (no instances) & A series-parallel graph transformation extends the ThOP hardness and approximation results. \\
 \citet{bloch2025algorithms} & 2025 & FPTAS (ThOP) & Theoretical (no instances) & FPTAS for ThOP on constant-speed and clique-structured graph classes. \\
-\bottomrule
-\end{tabular}
-\end{center}
+\end{longtable}
+}
 %% --- end inlined tables/tab_cat_small.tex ---

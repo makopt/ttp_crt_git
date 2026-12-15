@@ -1,15 +1,22 @@
 %% --- inlined from tables/tab_code_links.tex ---
 
-\begin{center}
-\footnotesize
-\captionof{table}{Code and resource links given by the original papers, with the result of a reachability check (a single HTTP request to each address) on 14 December 2026.}
-\label{tab:codelinks}
+{\footnotesize
 \setlength{\tabcolsep}{4pt}
 \renewcommand{\arraystretch}{1.15}
-\begin{tabular}{@{}p{3.6cm}lp{7.6cm}p{2.4cm}@{}}
+\begin{longtable}{@{}p{3.6cm}lp{7.6cm}p{2.4cm}@{}}
+\caption{Code and resource links given by the original papers, with the result of a reachability check (a single HTTP request to each address) on 14 December 2026.}\label{tab:codelinks}\\
 \toprule
 \textbf{Reference} & \textbf{Variant} & \textbf{Link given in the paper} & \textbf{Status} \\
 \midrule
+\endfirsthead
+\multicolumn{4}{l}{\footnotesize\itshape Table~\ref{tab:codelinks} continued}\\ \toprule
+\textbf{Reference} & \textbf{Variant} & \textbf{Link given in the paper} & \textbf{Status} \\
+\midrule
+\endhead
+\midrule \multicolumn{4}{r}{\footnotesize continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
 \citet{polyakovskiy2014comprehensive} & TTP1 & \url{http://cs.adelaide.edu.au/~optlog/research/ttp.php} & Reachable \\
 \citet{wagner2016stealing} & TTP1 & \url{http://cs.adelaide.edu.au/~optlog/research/ttp.php} & Reachable \\
 \citet{el2017local} & TTP1 & \url{https://github.com/yafrani/ttplab} & Reachable \\
@@ -32,7 +39,6 @@
 \midrule
 \citet{chagas2020ants} & ThOP & \url{https://github.com/jonatasbcchagas/aco_thop} & Reachable \\
 \citet{chagas2022efficiently} & ThOP & \url{https://github.com/jonatasbcchagas/aco_thop} & Reachable \\
-\bottomrule
-\end{tabular}
-\end{center}
+\end{longtable}
+}
 %% --- end inlined tables/tab_code_links.tex ---
