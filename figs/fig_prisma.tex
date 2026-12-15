@@ -10,7 +10,7 @@
 \newcommand{\nScreened}{681}   % records screened after duplicate removal
 \newcommand{\nExclScreen}{594} % excluded at screening
 \newcommand{\nRemain}{87}      % records retained after screening (before Google Scholar)
-\newcommand{\nGS}{40}          % other methods: Google Scholar 15 + reference lists 22 new (27 found, 5 theses already found by Google Scholar; Dec 2026) + authors' later studies 3
+\newcommand{\nGS}{40}          % other methods: Google Scholar 15 + reference lists 22 new (27 found, 5 theses already found by Google Scholar) + authors' later studies 3; other methods closed 5 December 2026
 \newcommand{\nCombined}{127}   % reports assessed for eligibility, \nRemain + \nGS
 \newcommand{\nExclFTa}{7}      % excluded: theses
 \newcommand{\nExclFTb}{1}      % excluded: short abstract with no model
@@ -48,9 +48,10 @@
 
 \node[other,left=0.9cm of combined] (other)
   {\textbf{Identified via other methods}\ \ \textbf{n=\nGS}\\
-   \scriptsize Google Scholar, not indexed by either database (n=15);
-   reference lists of later studies, December 2026 (n=22, after removing 5 theses already found); studies by the
-   authors published after the search (n=3)};
+   \scriptsize until 5 December 2026. Google Scholar, not indexed by either
+   database (n=15); reference lists of later studies (n=22, after removing
+   5 theses already found); studies by the authors available after the
+   database search (n=3)};
 
 \node[exc,right=0.5cm of dedup] (e1)
   {\textbf{n=\nDup} duplicate records removed};
