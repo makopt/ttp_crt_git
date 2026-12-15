@@ -20,13 +20,13 @@
 \begin{tikzpicture}[
   font=\footnotesize,
   >={Stealth[length=2mm]},
-  node distance=0.6cm,
+  node distance=0.45cm,
   box/.style={draw=VarTTP1!55!black,line width=0.7pt,fill=VarTTP1!30,
               align=center,inner sep=5pt,text width=5.2cm,rounded corners=2pt},
   other/.style={draw=VarThOP!55!black,line width=0.7pt,fill=VarThOP!25,
-              align=center,inner sep=5pt,text width=3.6cm,rounded corners=2pt},
+              align=center,inner sep=4pt,text width=4.0cm,rounded corners=2pt},
   exc/.style={draw=FigAmber!55!black,line width=0.6pt,fill=FigAmber!18,align=left,
-              inner sep=4pt,text width=3.6cm,rounded corners=2pt,font=\scriptsize},
+              inner sep=3pt,text width=4.6cm,rounded corners=2pt,font=\scriptsize},
   inc/.style={draw=VarThOP!50!black,line width=0.9pt,fill=VarThOP!50,text=black,
               align=center,inner sep=5pt,text width=5.2cm,rounded corners=2pt},
   a/.style={->,line width=0.8pt,black!55},
@@ -38,15 +38,15 @@
    Combined\ \ \textbf{n=\nUnion}};
 \node[box,below=of id] (dedup)
   {Records screened after duplicate removal\ \ \textbf{n=\nScreened}};
-\node[box,below=1.0cm of dedup] (screen)
+\node[box,below=0.7cm of dedup] (screen)
   {\textbf{Screening.} Records retained after screening\ \ \textbf{n=\nRemain}};
-\node[box,below=1.2cm of screen] (combined)
+\node[box,below=0.8cm of screen] (combined)
   {Reports assessed for eligibility\ \ \textbf{n=\nCombined}};
-\node[inc,below=1.0cm of combined] (final)
+\node[inc,below=0.8cm of combined] (final)
   {\textbf{Included.} Studies in the review\ \ \textbf{106}\\
    \scriptsize 105 primary studies $+$ 1 prior systematic survey};
 
-\node[other,left=0.9cm of combined] (other)
+\node[other,left=0.6cm of combined] (other)
   {\textbf{Identified via other methods}\ \ \textbf{n=\nGS}\\
    \scriptsize until 5 December 2026. Google Scholar, not indexed by either
    database (n=15); reference lists of later studies (n=22, after removing
