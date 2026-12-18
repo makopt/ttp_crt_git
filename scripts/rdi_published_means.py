@@ -1,10 +1,11 @@
-"""Descriptive RDI table and mean Friedman ranks of the nine TTP1 methods with
-published values on the categorised 60-instance benchmark.
+"""Descriptive RDI table and mean Friedman ranks of the ten TTP1 methods with
+published mean values on the categorized 60-instance benchmark.
 
 Source: data/published_values.xlsx, copied from the public LARC repository
 (Zenodo 10.5281/zenodo.24446640). CoCo+ is represented by the published mean of
 CoCoP over ten runs (Namazi et al. 2023, Tables 6-8), so that every method is
-represented by a mean. The version with the CoCo+ best values (Table 5) is
+represented by a mean. LARC (Chebil et al. 2026, a method by the authors of the
+review) is added from its published per-instance means (sheet LARC_means). The version with the CoCo+ best values (Table 5) is
 printed for comparison.
 Run: python3 scripts/rdi_published_means.py
 """
@@ -16,7 +17,8 @@ from scipy.stats import friedmanchisquare, rankdata
 D = Path(__file__).resolve().parent.parent / "data" / "published_values.xlsx"
 pub = pd.read_excel(D, sheet_name="published_values").set_index("instance")
 means = pd.read_excel(D, sheet_name="CoCoP_means").set_index("instance")
-Q05 = {9: 3.102}
+larc = pd.read_excel(D, sheet_name="LARC_means").set_index("instance")
+Q05 = {9: 3.102, 10: 3.164}
 
 def cat(i):
     if "bounded-strongly-corr_01" in i: return "A"
@@ -40,6 +42,7 @@ def table(P, label):
     print("categories:", c.value_counts().to_dict())
 
 P_mean = pub.copy(); P_mean["CoCo+"] = means.loc[pub.index, "CoCoP_mean"]
+P_mean["LARC"] = larc.loc[pub.index, "LARC_mean"]
 table(P_mean, "CoCo+ as published mean of CoCoP (used in the new version)")
 table(pub, "CoCo+ as best value over all runs (main results table)")
 
@@ -48,14 +51,15 @@ HW = {"CoCo": ("Mean of 10 runs", "Intel Xeon X5650 2.66GHz"),
       "CoCo+": ("Mean of 10 runs (CoCoP)", "Not stated"),
       "CS2SA": ("Mean of 10 runs, rounded distances", "Core i3-2370M 2.40GHz, Java"),
       "MA2B": ("Mean of 10 runs, rounded distances", "Core i7-5700HQ 2.70GHz, Java"),
-      "S5": ("Mean of 10 runs, re-run by Zhang et al.", "Not stated"),
+      "S5": ("Mean of 10 runs, rerun by Zhang et al.", "Not stated"),
       "SAVI": ("Mean", "AMD Ryzen 7 5800U 1.9GHz, Java"),
       "RWS": ("Mean of 10 runs", "Not stated"),
       "CS2SA*": ("Mean, rounded distances", "Java"),
-      "MATLS": ("Mean of 10 runs, re-run by Zhang et al.", "Not stated")}
+      "MATLS": ("Mean of 10 runs, rerun by Zhang et al.", "Not stated"),
+      "LARC": ("Mean of 10 runs", "Apple M1 Pro, Python with Numba")}
 REF = {"CoCo": "namazi2019cooperative", "CoCo+": "namazi2023solving", "CS2SA": "el2016population",
        "MA2B": "el2016population", "S5": "faulkner2015approximate", "SAVI": "nguyen2023simulated",
-       "RWS": "zhang2021solving", "CS2SA*": "el2018efficiently", "MATLS": "mei2014improving"}
+       "RWS": "zhang2021solving", "CS2SA*": "el2018efficiently", "MATLS": "mei2014improving", "LARC": "chebil2026larc"}
 P = P_mean
 best, worst = P.max(axis=1), P.min(axis=1)
 R = P.rsub(best, axis=0).div(best - worst, axis=0) * 100
