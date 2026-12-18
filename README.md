@@ -1,6 +1,6 @@
 # ttp_crt_git
 
-Supplementary material of the review **"A Critical Review of Methods, Benchmarks and Published Results for the Traveling Thief Problem"** by K. Chebil and M. Khemakhem.
+Supplementary material of the review **"A Critical Review of the Traveling Thief Problem"** by K. Chebil and M. Khemakhem.
 
 The review covers 105 primary studies of the Traveling Thief Problem (TTP) and its variants, published from 2013 to 2027, plus one prior survey. Code and resource links were checked on 14 December 2026.
 
