@@ -1,6 +1,6 @@
 # ttp_crt_git
 
-Supplementary material of the review **"A Critical Review of Methods, Benchmarks and Published Results for the Traveling Thief Problem"** by M. Khemakhem and K. Chebil.
+Supplementary material of the review **"A Critical Review of Methods, Benchmarks and Published Results for the Traveling Thief Problem"** by K. Chebil and M. Khemakhem.
 
 The review covers 105 primary studies of the Traveling Thief Problem (TTP) and its variants, published from 2013 to 2027, plus one prior survey. Code and resource links were checked on 14 December 2026.
 
@@ -26,7 +26,7 @@ ttp_crt_git/
 |---|---|
 | `ttp_biblio_meta.tex`, `ttp_biblio_meta.pdf` | Per-paper fact sheets, one block per study, grouped by variant. Each block gives the variant, algorithm, benchmark, metric, statistical test, runs, hardware, code, baselines and key result, then an abstract, the contribution, the authors' claims, the evidence base, the stated limitations, and lists of strengths and weaknesses. Only facts stated in a paper, or checkable by reading it, are recorded. |
 | `ttp_references.bib` | The bibliography of the review and of the fact sheets, merged into one file. |
-| `published_values.xlsx` | Per-instance published values of the nine TTP1 methods compared on the categorised 60-instance benchmark, with the source table of each value and whether it is a best or a mean value. Sheet `CoCoP_means` holds the published means of CoCoP over ten runs. Copied from the public data of the LARC paper (Zenodo, doi:10.5281/zenodo.24446640). |
+| `published_values.xlsx` | Per-instance published values of the nine TTP1 methods compared on the categorized 60-instance benchmark, with the source table of each value and whether it is a best or a mean value. Sheet `CoCoP_means` holds the published means of CoCoP over ten runs. Copied from the public data of the LARC paper (Zenodo, doi:10.5281/zenodo.24446640). |
 
 To rebuild the fact sheets: `pdflatex ttp_biblio_meta.tex`, `bibtex ttp_biblio_meta`, then `pdflatex` twice, in `data/`.
 
@@ -48,7 +48,7 @@ python3 scripts/rdi_published_means.py
 | `tab_coupling.tex` | The 90 method-proposing studies by coupling class and algorithm family |
 | `tab_benchmarks.tex` | Benchmark instances per variant and whether they can be obtained |
 | `tab_ttp2_thop.tex` | Reported evidence for TTP2 and ThOP methods |
-| `tab_catalogs.tex` | Catalogue of the reviewed studies, one row per study |
+| `tab_catalogs.tex` | Catalog of the reviewed studies, one row per study |
 | `tab_reporting.tex` | Audit of experimental practice, one row per study, with subtotals by variant |
 | `tab_code_links.tex` | Code and resource links given by the papers, with their status on 14 December 2026 |
 | `figs/fig_prisma.tex` | Study-selection flow |
@@ -56,7 +56,7 @@ python3 scripts/rdi_published_means.py
 ## 5. Definitions
 
 - **Primary studies.** 105. The prior survey (Sarkar et al., 2024) is not counted. Two studies are listed under two variants in the audit (`bonyadi2013travelling`, `herring2020dynamic`) and are counted once in the totals.
-- **Audit columns.** Evidence base (theoretical, self-generated, one-off subset, shared subset, categorised 60 instances, full library), runs, reported statistic, significance test, use of the standard benchmark of the variant, code released, and comparison with a current method. A blank cell means the paper does not state it.
+- **Audit columns.** Evidence base (theoretical, own synthetic set, own subset, shared subset, categorized 60 instances, full library), runs, reported statistic, significance test, use of the standard benchmark of the variant, code released, and comparison with a current method. A blank cell means the paper does not state it.
 - **Link check.** One HTTP request per address; status 200 counts as reachable.
 
 ## 6. Known limitations

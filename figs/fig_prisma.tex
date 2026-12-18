@@ -20,7 +20,7 @@
 \begin{tikzpicture}[
   font=\footnotesize,
   >={Stealth[length=2mm]},
-  node distance=0.45cm,
+  node distance=0.35cm,
   box/.style={draw=VarTTP1!55!black,line width=0.7pt,fill=VarTTP1!30,
               align=center,inner sep=5pt,text width=5.2cm,rounded corners=2pt},
   other/.style={draw=VarThOP!55!black,line width=0.7pt,fill=VarThOP!25,
@@ -38,33 +38,33 @@
    Combined\ \ \textbf{n=\nUnion}};
 \node[box,below=of id] (dedup)
   {Records screened after duplicate removal\ \ \textbf{n=\nScreened}};
-\node[box,below=0.7cm of dedup] (screen)
+\node[box,below=0.5cm of dedup] (screen)
   {\textbf{Screening.} Records retained after screening\ \ \textbf{n=\nRemain}};
-\node[box,below=0.8cm of screen] (combined)
+\node[box,below=0.6cm of screen] (combined)
   {Reports assessed for eligibility\ \ \textbf{n=\nCombined}};
-\node[inc,below=0.8cm of combined] (final)
+\node[inc,below=0.6cm of combined] (final)
   {\textbf{Included.} Studies in the review\ \ \textbf{106}\\
    \scriptsize 105 primary studies $+$ 1 prior systematic survey};
 
 \node[other,left=0.6cm of combined] (other)
   {\textbf{Identified via other methods}\ \ \textbf{n=\nGS}\\
    \scriptsize until 5 December 2026. Google Scholar, not indexed by either
-   database (n=15); reference lists of later studies (n=22, after removing
-   5 theses already found); studies by the authors available after the
+   database (n=15), reference lists of later studies (n=22, after removing
+   5 theses already found), studies by the authors available after the
    database search (n=3)};
 
 \node[exc,right=0.5cm of dedup] (e1)
   {\textbf{n=\nDup} duplicate records removed};
 \node[exc,right=0.5cm of screen] (e2)
-  {\textbf{n=\nExclScreen} excluded at screening: off-topic, including the
-   TTP used only as a minor example; not in English; outside January 2013 to
-   September 2026; an excluded document type; or a short abstract with no
+  {\textbf{n=\nExclScreen} excluded at screening as out of scope, including the
+   TTP used only as a minor example, or as not in English, outside January 2013 to
+   September 2026, an excluded document type, or a short abstract with no
    model};
 \node[exc,right=0.5cm of final] (e3)
-  {\textbf{n=21} excluded after combining the two streams: theses
-   (n=\nExclFTa); short abstract with no model (n=\nExclFTb); not a TTP
-   study (n=8); TTP used only as a test case (n=1); not in English (n=1);
-   not peer reviewed (n=1); a review (n=1); duplicate publication (n=1)};
+  {\textbf{n=21} excluded after combining the two streams. Theses
+   (n=\nExclFTa), short abstract with no model (n=\nExclFTb), not a TTP
+   study (n=8), TTP used only as a test case (n=1), not in English (n=1),
+   not peer reviewed (n=1), a review (n=1), duplicate publication (n=1)};
 
 \draw[a] (id) -- (dedup);
 \draw[a] (dedup) -- (screen);
